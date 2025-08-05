@@ -1,0 +1,157 @@
+@media only screen and (min-width: 200px) and (max-width: 575px){
+
+ .header-mid {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-mid>button{
+	width: 100%;
+  justify-content: center;
+	padding: 7px 20px;
+	border-radius: 10px 10px 10px 10px;
+	background-color: goldenrod;
+	color: white;
+	font-size: 22px;
+	position: fixed;
+	bottom: 0px;
+}
+
+.section2group{
+  flex-basis: 95%;
+  margin: 10px 1.5%;
+}
+
+.section1txt{
+  font-size: 12px;
+}
+
+.section1BackgroundImage-mid{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.section1Container2{
+	margin: 40px 20px;
+}
+
+.sectionCoreServices-mid{
+	display: flex;
+	flex-direction: column;
+}
+
+.section2coreContainer{
+	display: flex;
+	flex-direction: column;
+	margin: 10px 10px;
+}
+
+.section3group{
+	display: flex;
+	flex-direction: column;
+}
+
+.section3Container{
+	margin: 10px 20px;
+}
+
+.section3txt{
+	margin: 30px auto;
+	text-align: center;
+}
+
+.section4group{
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+}
+
+.section4txtlong{
+	text-align: center;
+}
+
+.section4Container{
+	flex-basis: 10%;
+	margin: 20px 30%;
+	margin-bottom: 30px;
+}
+
+.slider{
+	padding: 20px 0px;
+	margin: 30px 20px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.sliderContainer{
+	height: 180px;
+	width: 180px;
+	text-align: center;
+	display: block;
+	margin: 20px 10px;
+	padding: 10px 0px;
+	border-radius: 0px 10px 0px 10px;
+	position: relative;
+	left: 0px;
+}
+
+.sliderContainer figure img{
+	width: 50%;
+	margin: 20px auto;
+}
+
+.sliderContent p{
+	font-size: 14px;
+}
+
+.section6Box figure{
+	flex-basis: 70%;
+	margin: 0px 1.5%;
+}
+
+.section7Box1{
+	flex-basis: 5%;
+}
+
+.section7Box2{
+	flex-basis: 90%;
+}
+
+.section7Box3{
+	flex-basis: 5%;
+}
+
+.footer{
+	margin-bottom: 30px;
+}
+
+.truck{
+	display: none;
+}
+
+.section1color i{
+	font-size: 14px;
+}
+}
+
+
+@media only screen and (min-width: 576px) and (max-width: 992px){
+	.section2group{
+	flex-basis: 46%;
+	margin: 10px 1.5%;
+	}
+
+	.section1txt{
+		font-size: 19px;
+	}
+
+	.slider{
+		margin: 30px 120px;
+	}
+}
